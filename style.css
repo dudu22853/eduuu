@@ -1,0 +1,163 @@
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background-color: #eef5ee;
+
+    color: #1f3d24;
+
+}
+
+.cabecalho {
+
+    background-color: #286b35;
+
+    color: white;
+
+    padding: 20px;
+
+    text-align: center;
+
+}
+
+.cabecalho h1 {
+
+    margin-bottom: 10px;
+
+}
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+}
+
+main {
+
+    max-width: 1000px;
+
+    margin: 40px auto;
+
+    padding: 20px;
+
+    text-align: center;
+
+}
+
+main h2 {
+
+    margin-bottom: 25px;
+
+    font-size: 28px;
+
+}
+
+.cartao {
+
+    display: flex;
+
+    justify-content: center;
+
+}
+
+.cartao-interno {
+
+    display: flex;
+
+    gap: 25px;
+
+    width: 100%;
+
+    justify-content: center;
+
+}
+
+.cartao-frente,
+
+.cartao-verso {
+
+    background-color: white;
+
+    width: 400px;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+}
+
+.cartao-frente img,
+
+.cartao-verso img {
+
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+}
+
+.cartao-frente p,
+
+.cartao-verso p {
+
+    margin-top: 15px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+}
+
+footer {
+
+    margin-top: 40px;
+
+    background-color: #286b35;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+}
+
+@media (max-width: 800px) {
+
+    .cartao-interno {
+
+        flex-direction: column;
+
+        align-items: center;
+
+    }
+
+    .cartao-frente,
+
+    .cartao-verso {
+
+        width: 90%;
+
+    }
+
+}
